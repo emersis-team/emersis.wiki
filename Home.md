@@ -1,4 +1,4 @@
-Propuesta de Proyecto [Inception Deck] 
+# Propuesta de Proyecto [Inception Deck] 
 Punto de partida para un proyecto ágil.
 Por qué estamos aquí [why are we here]
 A partir de la pandemia generada por el COVID19, el Centro de Investigación y Desarrollo de Sistemas Operacionales (CIDESO), perteneciente a la Dirección General de Investigación y Desarrollo (DIGID) del Ejército Argentino, elabora la siguiente propuesta de ¨Sistema¨ para contribuir con la solución de la crisis actual. El sistema apunta, por un lado, a vincular aquellos interesados que quieran colaborar con aquellos que tengan necesidades que satisfacer en el marco de una Emergencia, es decir conectar a alguien que tiene una capacidad con alguien que tiene una necesidad, sumando la posibilidad de incluir a determinadas instancias Gubernamentales en la gestión y coordinación del conjunto de las iniciativas que se generen.
