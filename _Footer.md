@@ -1,1 +1,1 @@
-Pie de pagina
+Pie de pagina - acá se puede poner la información que necesitemos
